@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivia de Running</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <div id="quiz-screen">
+            <h1>🏃‍♂️ Running Trivia 🏁</h1>
+            <p id="question-number">Pregunta 1 de 5</p>
+            <div id="question-text" class="question">Cargando pregunta...</div>
+            <div id="options" class="options-container">
+                </div>
+        </div>
+
+        <div id="result-screen" class="hidden">
+            <h1>¡Meta Alcanzada! 🏆</h1>
+            <p id="score-text">Sacaste 0 de 5</p>
+            <button onclick="restartQuiz()">Correr de nuevo</button>
+        </div>
+    </div>
+
+    <script src="base.js"></script>
+</body>
+</html>
